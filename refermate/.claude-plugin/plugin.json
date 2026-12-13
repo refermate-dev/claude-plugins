@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "refermate",
+  "displayName": "Refermate",
+  "version": "0.2.0",
+  "description": "Find coupons and cash back, compare products, and review your Refermate creator campaigns, submissions and referral codes.",
+  "author": {
+    "name": "Refermate LLC",
+    "url": "https://refermate.com"
+  },
+  "homepage": "https://refermate.com",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/refermate-dev/claude-plugins/tree/main/refermate",
+  "supportUrl": "https://refermate.com/faq",
+  "privacyPolicyUrl": "https://refermate.com/privacy",
+  "termsOfServiceUrl": "https://refermate.com/terms",
+  "keywords": ["shopping", "cashback", "coupons", "creators"]
+}

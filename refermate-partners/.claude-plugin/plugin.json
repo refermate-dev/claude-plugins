@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "refermate-partners",
+  "displayName": "Refermate Partners",
+  "version": "1.0.0",
+  "description": "Review store performance, manage referral programs and creator campaigns, and preview commissions with your Refermate Partners permissions.",
+  "author": {
+    "name": "Refermate LLC",
+    "url": "https://refermate.com"
+  },
+  "homepage": "https://partners.refermate.com",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/refermate-dev/claude-plugins/tree/main/refermate-partners",
+  "supportUrl": "https://partners.refermate.com/faq",
+  "privacyPolicyUrl": "https://refermate.com/privacy",
+  "termsOfServiceUrl": "https://partners.refermate.com/terms",
+  "keywords": ["referrals", "creator-campaigns", "commissions", "commerce"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "refermate": {
+      "type": "http",
+      "url": "https://mcp.refermate.com/api/mcp"
+    }
+  }
+}

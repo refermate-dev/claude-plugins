@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "refermate-partners": {
+      "type": "http",
+      "url": "https://mcp.refermate.com/merchant"
+    }
+  }
+}
