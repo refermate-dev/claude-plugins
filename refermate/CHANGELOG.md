@@ -2,6 +2,11 @@
 
 This file records changes to the Refermate Claude Code plugin package.
 
+## 0.2.1
+
+- Explain campaign paging, revision and offer history, and verification of sharing codes.
+- Clarify social access changes and manual review of withdrawal requests.
+
 ## 0.2.0
 
 - Add a creator workflow skill for campaign status, verified codes and referral eligibility.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Separate the dashboard preview from complete application and campaign reviews.
+- Explain how to estimate a discounted line with multiple items and how to verify a cancelled change.
+
 ## 1.0.0
 
 - Connect to Refermate Partners over authenticated HTTP MCP.

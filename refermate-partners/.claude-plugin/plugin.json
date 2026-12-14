@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "refermate-partners",
   "displayName": "Refermate Partners",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Review store performance, manage referral programs and creator campaigns, and preview commissions with your Refermate Partners permissions.",
   "author": {
     "name": "Refermate LLC",
