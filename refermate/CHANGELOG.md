@@ -2,6 +2,10 @@
 
 This file records changes to the Refermate Claude Code plugin package.
 
+## 0.2.2
+
+- Replace command examples and setup links in the README with a description of account access and the review workflow.
+
 ## 0.2.1
 
 - Explain campaign paging, revision and offer history, and verification of sharing codes.

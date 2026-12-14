@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Replace command examples and setup links in the README with a description of account access and the review workflow.
+
 ## 1.0.1
 
 - Separate the dashboard preview from complete application and campaign reviews.
